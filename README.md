@@ -21,7 +21,7 @@ which discusses the history and future of the project.
 
 ### Contributing
 
-Contributions and suggestions for the Developer Guide are all welcome;
+Contributions and suggestions for the Developer Guide are welcome;
 make a start by reading the [contributing guidelines][guide] and follow the [contributing code of conduct][conduct].
 
 For other contributions to these pages please [create an issue][issues] or open a [pull request][request].
